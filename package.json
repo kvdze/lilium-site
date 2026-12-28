@@ -1,0 +1,24 @@
+{
+  "name": "lilium-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive three-lily particle scene with a live source trace and animated camera.",
+  "author": "Ishan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kvdze/lilium-site.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}

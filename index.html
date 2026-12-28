@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flower Study — Live Code</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <!-- Full-screen flower stage with a quiet live-code layer along the bottom -->
+      <section class="editor-pane" aria-label="Исходный код цветочной сцены">
+        <header class="editor-header">
+          <div id="status-pill" class="status-pill" aria-live="polite">
+            <span class="status-dot"></span>
+            <span id="status-text">RENDERING</span>
+          </div>
+        </header>
+
+        <div id="code-viewport" class="code-viewport" tabindex="0"></div>
+      </section>
+
+      <section class="visual-pane" aria-label="Интерактивная сцена с лилиями">
+        <div id="canvas-host" class="canvas-host"></div>
+        <div class="visual-vignette" aria-hidden="true"></div>
+        <div id="interaction-fx" class="interaction-fx" aria-hidden="true"></div>
+
+        <div class="controls-bar" role="toolbar" aria-label="Управление сценой">
+          <button id="btn-replay" class="ctrl-btn" type="button" title="Запустить раскрытие заново (R)">REPLAY</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
